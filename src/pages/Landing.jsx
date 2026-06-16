@@ -872,21 +872,25 @@ function Contact() {
           light
           eyebrow="Get in Touch"
           title={<>Contact <span className="text-gold">IPS India</span></>}
-          desc="Questions, partnership, or media enquiries? We respond instantly on WhatsApp."
+          desc="Questions, partnership, or media enquiries? Reach us on WhatsApp or email us at info@ips-india.com."
         />
         <div className="grid lg:grid-cols-5 gap-8">
           <div className="lg:col-span-2 space-y-6">
             {[
-              { Icon: CalendarDays, t: "Event Dates", v: "11–12 July 2026" },
+              { Icon: CalendarDays, t: "Event Dates", v: "11\u201312 July 2026" },
               { Icon: MapPin, t: "Venue", v: "ND Gardens, Bhimavaram" },
-              { Icon: MessageCircle, t: "WhatsApp Support", v: "Available 9 AM – 9 PM IST" },
-              { Icon: Mail, t: "Brand", v: "IPS India 2026" },
-            ].map(({ Icon, t, v }) => (
+              { Icon: MessageCircle, t: "WhatsApp Support", v: "Available 9 AM \u2013 9 PM IST" },
+              { Icon: Mail, t: "Email", v: "info@ips-india.com", href: "mailto:info@ips-india.com" },
+            ].map(({ Icon, t, v, href }) => (
               <div key={t} className="flex items-start gap-4 rounded-xl border border-white/10 bg-white/5 p-5">
                 <div className="text-gold mt-0.5"><Icon size={22} /></div>
                 <div>
                   <div className="text-xs font-bold uppercase tracking-wider text-gold">{t}</div>
-                  <div className="text-sm text-white/85 mt-0.5">{v}</div>
+                  {href ? (
+                    <a href={href} className="text-sm text-white/85 mt-0.5 hover:text-gold transition-colors block">{v}</a>
+                  ) : (
+                    <div className="text-sm text-white/85 mt-0.5">{v}</div>
+                  )}
                 </div>
               </div>
             ))}
