@@ -160,9 +160,20 @@ function Hero() {
       />
       <div className="absolute inset-0 bg-gradient-to-r from-[color:var(--navy-deep)]/95 via-[color:var(--navy-deep)]/80 to-[color:var(--navy-deep)]/40" />
       <div className="relative container-px mx-auto py-32 lg:py-40 text-white max-w-5xl">
-        <div className="inline-flex items-center gap-2 rounded-full border border-gold/40 bg-gold/10 px-4 py-2 text-sm text-gold animate-fade-up">
-          <span className="h-2 w-2 rounded-full bg-gold animate-pulse" />
-          11–12 July 2026 · ND Gardens, Bhimavaram
+        <div className="inline-flex flex-col sm:flex-row items-start sm:items-center gap-3 sm:gap-6 rounded-2xl bg-white/60 px-3 py-2 sm:py-2 text-navy-deep shadow-2xl animate-fade-up select-none">
+          <div className="flex items-center gap-2.5 font-bold text-sm sm:text-base tracking-wide text-navy-deep">
+            <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-navy/5 text-navy">
+              <CalendarDays className="h-4.5 w-4.5" />
+            </span>
+            1–2 August 2026
+          </div>
+          <div className="hidden sm:block h-6 w-[1px] bg-navy-deep/10" />
+          <div className="flex items-center gap-2.5 font-semibold text-sm sm:text-base text-navy-deep/90">
+            <span className="flex h-8 w-8 items-center justify-center rounded-lg text-red-500">
+              <MapPin className="h-4.5 w-4.5" />
+            </span>
+            ND Gardens, Bhimavaram
+          </div>
         </div>
         <h1 className="mt-6 text-5xl sm:text-6xl lg:text-7xl font-black leading-[1.05] animate-fade-up">
           IPS <span className="text-gradient-gold">India 2026</span>
@@ -684,7 +695,7 @@ function Venue() {
               <div className="text-xs font-bold tracking-[0.2em] text-gold uppercase">Venue Address</div>
               <h3 className="mt-2 text-lg font-bold text-navy-deep">ND Gardens</h3>
               <p className="text-sm text-muted-foreground">Bhimavaram, Andhra Pradesh, India</p>
-              <p className="mt-3 text-sm text-muted-foreground">11–12 July 2026 · 10:00 AM – 8:00 PM</p>
+              <p className="mt-3 text-sm text-muted-foreground">1–2 August 2026 · 10:00 AM – 8:00 PM</p>
               <a
                 href={directionsUrl}
                 target="_blank"
@@ -877,7 +888,7 @@ function Contact() {
         <div className="grid lg:grid-cols-5 gap-8">
           <div className="lg:col-span-2 space-y-6">
             {[
-              { Icon: CalendarDays, t: "Event Dates", v: "11\u201312 July 2026" },
+              { Icon: CalendarDays, t: "Event Dates", v: "1\u20132 August 2026" },
               { Icon: MapPin, t: "Venue", v: "ND Gardens, Bhimavaram" },
               { Icon: MessageCircle, t: "WhatsApp Support", v: "Available 9 AM \u2013 9 PM IST" },
               { Icon: Mail, t: "Email", v: "info@ips-india.com", href: "mailto:info@ips-india.com" },
@@ -1005,7 +1016,7 @@ function Footer() {
             </div>
             <p className="mt-5 text-sm text-white/65 leading-relaxed max-w-sm">
               India's premier property and investment exhibition. Connecting developers, investors,
-              brokers and buyers — 11–12 July 2026 at ND Gardens, Bhimavaram.
+              brokers and buyers — 1–2 August 2026 at ND Gardens, Bhimavaram.
             </p>
             <div className="mt-5 flex gap-3">
               {["Facebook", "Instagram", "LinkedIn", "YouTube"].map((s) => (
