@@ -165,7 +165,7 @@ function Hero() {
             <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-navy/5 text-navy">
               <CalendarDays className="h-4.5 w-4.5" />
             </span>
-            1–2 August 2026
+            1 & 2 August 2026
           </div>
           <div className="hidden sm:block h-6 w-[1px] bg-navy-deep/10" />
           <div className="flex items-center gap-2.5 font-semibold text-sm sm:text-base text-navy-deep/90">
@@ -695,7 +695,7 @@ function Venue() {
               <div className="text-xs font-bold tracking-[0.2em] text-gold uppercase">Venue Address</div>
               <h3 className="mt-2 text-lg font-bold text-navy-deep">ND Gardens</h3>
               <p className="text-sm text-muted-foreground">Bhimavaram, Andhra Pradesh, India</p>
-              <p className="mt-3 text-sm text-muted-foreground">1–2 August 2026 · 10:00 AM – 8:00 PM</p>
+              <p className="mt-3 text-sm text-muted-foreground">1 & 2 August 2026 · 10:00 AM – 8:00 PM</p>
               <a
                 href={directionsUrl}
                 target="_blank"
@@ -888,7 +888,7 @@ function Contact() {
         <div className="grid lg:grid-cols-5 gap-8">
           <div className="lg:col-span-2 space-y-6">
             {[
-              { Icon: CalendarDays, t: "Event Dates", v: "1\u20132 August 2026" },
+              { Icon: CalendarDays, t: "Event Dates", v: "1 & 2 August 2026" },
               { Icon: MapPin, t: "Venue", v: "ND Gardens, Bhimavaram" },
               { Icon: MessageCircle, t: "WhatsApp Support", v: "Available 9 AM \u2013 9 PM IST" },
               { Icon: Mail, t: "Email", v: "info@ips-india.com", href: "mailto:info@ips-india.com" },
@@ -1016,7 +1016,7 @@ function Footer() {
             </div>
             <p className="mt-5 text-sm text-white/65 leading-relaxed max-w-sm">
               India's premier property and investment exhibition. Connecting developers, investors,
-              brokers and buyers — 1–2 August 2026 at ND Gardens, Bhimavaram.
+              brokers and buyers — 1 & 2 August 2026 at ND Gardens, Bhimavaram.
             </p>
             <div className="mt-5 flex gap-3">
               {["Facebook", "Instagram", "LinkedIn", "YouTube"].map((s) => (
